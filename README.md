@@ -1,24 +1,350 @@
-<h1 align="center">Hi 👋, I'm SURAJ SINGH BHANDARI</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!-- ========================================================= -->
 
-- 🔭 I’m currently working on [https://portfolio-website-uvi8.onrender.com/](https://portfolio-website-uvi8.onrender.com/)
+<!--                    SURAJ SINGH BHANDARI                   -->
 
-- 👯 I’m looking to collaborate on [https://portfolio-website-uvi8.onrender.com/](https://portfolio-website-uvi8.onrender.com/)
+<!--                 GitHub Profile README.md                   -->
 
-- 🤝 I’m looking for help with [https://portfolio-website-uvi8.onrender.com/](https://portfolio-website-uvi8.onrender.com/)
+<!-- ========================================================= -->
 
-- 👨‍💻 All of my projects are available at [https://portfolio-website-uvi8.onrender.com/](https://portfolio-website-uvi8.onrender.com/)
+<div align="center">
 
-- 📝 I regularly write articles on [https://portfolio-website-uvi8.onrender.com/](https://portfolio-website-uvi8.onrender.com/)
+  <!-- HEADER -->
 
-- 📫 How to reach me **surajsbhandari.dev@gmail.com**
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=220&section=header&text=Suraj%20Singh%20Bhandari&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Software%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" width="100%" />
 
-- 📄 Know about my experiences [https://portfolio-website-uvi8.onrender.com/](https://portfolio-website-uvi8.onrender.com/)
+  <br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/suraj-singh-bhandari-a536313b5/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/suraj-singh-bhandari-a536313b5/" height="30" width="40" /></a>
+  <!-- TYPING INTRO -->
+
+  <a href="https://github.com/SURAJSBHANDARI">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Suraj+Singh+Bhandari;Frontend+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+Projects+%E2%80%A2+Learning+%E2%80%A2+Experimenting;Turning+Ideas+Into+Real+Products+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+
+<br/><br/>
+
+  <!-- SOCIAL LINKS -->
+
+  <a href="https://github.com/SURAJSBHANDARI">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/suraj-singh-bhandari-a536313b5/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:surajsbhandari.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://portfolio-website-uvi8.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+
+<br/><br/>
+
+  <!-- PROFILE VIEWS / FOLLOWERS -->
+
+  <img src="https://komarev.com/ghpvc/?username=SURAJSBHANDARI&label=Profile%20Views&color=06B6D4&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/SURAJSBHANDARI?label=Followers&style=for-the-badge&color=1E3A8A" alt="GitHub Followers"/>
+
+</div>
+
+<br/>
+
+---
+
+## 👨‍💻 About Me
+
+```javascript
+const suraj = {
+    name: "Suraj Singh Bhandari",
+    location: "India 🇮🇳",
+    role: "Frontend Developer",
+    currentlyLearning: [
+        "Software Engineering",
+        "System Design",
+        "AI & Automation",
+        "Backend Development"
+    ],
+    interests: [
+        "Web Development",
+        "AI/ML",
+        "Developer Tools",
+        "Automation",
+        "Open Source"
+    ],
+    philosophy: "Build. Break. Learn. Improve. Repeat. 🚀"
+};
+```
+
+* 🔭 Currently building and experimenting with software projects
+* 🌱 Continuously learning modern web technologies and software engineering
+* 👯 Open to collaborating on interesting projects
+* 💡 Interested in turning ideas into useful products
+* 🧠 Exploring AI, automation, backend systems and developer tooling
+* 🎯 Focused on becoming a stronger full-stack/software engineer
+* 📫 Reach me at **[surajsbhandari.dev@gmail.com](mailto:surajsbhandari.dev@gmail.com)**
+* 🌐 Portfolio: **https://portfolio-website-uvi8.onrender.com/**
+
+---
+
+# 🚀 What I'm Currently Working On
+
+<div align="center">
+
+| 🔧 Area             | 🎯 Focus                                             |
+| ------------------- | ---------------------------------------------------- |
+| 🌐 Web Development  | Modern, responsive and production-ready applications |
+| 🤖 AI & Automation  | AI-powered tools and intelligent assistants          |
+| ⚙️ Backend          | APIs, databases and scalable systems                 |
+| 🧠 Computer Science | Data structures, algorithms and system fundamentals  |
+| 🛠️ Developer Tools | Building useful tools from scratch                   |
+| 🚀 Projects         | Turning ideas into working products                  |
+
+</div>
+
+---
+
+# 🧰 Tech Stack
+
+### 💻 Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript,go,rust,dart,kotlin,php" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+### 🌐 Frontend
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,angular,bootstrap,tailwind" />
+</p>
+
+### ⚙️ Backend & Frameworks
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask,spring" />
+</p>
+
+### 🗄️ Databases
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,sqlite" />
+</p>
+
+### ☁️ Cloud, DevOps & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vercel,firebase" />
+</p>
+
+### 🎨 Design & Creative Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,photoshop,blender" />
+</p>
+
+### 📱 Other Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=android,flutter,electron,arduino,unity,qt" />
+</p>
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/SURAJSBHANDARI">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SURAJSBHANDARI&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&theme=tokyonight" alt="Suraj's GitHub Stats"/>
+</a>
+
+<a href="https://github.com/SURAJSBHANDARI">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SURAJSBHANDARI&layout=compact&hide_border=true&langs_count=10&theme=tokyonight" alt="Top Languages"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.demolab.com?user=SURAJSBHANDARI&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+# 📈 Contribution Activity
+
+<div align="center">
+
+<a href="https://github.com/SURAJSBHANDARI">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SURAJSBHANDARI&theme=tokyo-night&hide_border=true&area=true&custom_title=Suraj%27s%20Contribution%20Graph" width="95%" alt="GitHub Activity Graph"/>
+</a>
+
+</div>
+
+---
+
+# 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SURAJSBHANDARI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+# ⭐ Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/SURAJSBHANDARI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SURAJSBHANDARI&repo=portfolio-website&theme=tokyonight&hide_border=true" alt="Portfolio Project"/>
+</a>
+
+<a href="https://github.com/SURAJSBHANDARI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SURAJSBHANDARI&repo=TaskFlow&theme=tokyonight&hide_border=true" alt="TaskFlow Project"/>
+</a>
+
+</div>
+
+> 💡 **Replace the repository names above with your actual featured repository names.**
+>
+> You can add up to several project cards using the same format.
+
+### 🚀 Project Showcase
+
+| Project                 | Description                                          | Technologies            |
+| ----------------------- | ---------------------------------------------------- | ----------------------- |
+| 🌐 **Portfolio**        | Personal developer portfolio and project showcase    | HTML • CSS • JavaScript |
+| 📋 **TaskFlow**         | Productivity/task management application             | React • JavaScript      |
+| 🤖 **AI Projects**      | AI-powered tools and experiments                     | Python • AI • APIs      |
+| 🛠️ **Developer Tools** | Experimental tools built to solve practical problems | Multiple Technologies   |
+
+---
+
+# 💡 Current Interests
+
+```text
+┌───────────────────────────────────────────────────────────┐
+│                                                           │
+│   🌐 Web Development       🤖 Artificial Intelligence     │
+│                                                           │
+│   ⚙️ Backend Systems       🧠 Computer Science            │
+│                                                           │
+│   🗄️ Databases             ☁️ Cloud & DevOps              │
+│                                                           │
+│   🔧 Developer Tools       🚀 Product Development          │
+│                                                           │
+└───────────────────────────────────────────────────────────┘
+```
+
+---
+
+# 🧠 Developer Journey
+
+<div align="center">
+
+```text
+Learn
+  ↓
+Build
+  ↓
+Break
+  ↓
+Debug
+  ↓
+Understand
+  ↓
+Improve
+  ↓
+Build Something Better 🚀
+```
+
+</div>
+
+---
+
+# 📌 GitHub Metrics
+
+<div align="center">
+
+<img src="https://img.shields.io/github/stars/SURAJSBHANDARI?style=for-the-badge&logo=github&label=Stars&color=yellow" alt="GitHub Stars"/>
+
+<img src="https://img.shields.io/github/followers/SURAJSBHANDARI?style=for-the-badge&logo=github&label=Followers&color=blue" alt="GitHub Followers"/>
+
+<img src="https://img.shields.io/github/commit-activity/y/SURAJSBHANDARI?style=for-the-badge&logo=git&label=Commits" alt="Commit Activity"/>
+
+<img src="https://img.shields.io/github/last-commit/SURAJSBHANDARI/SURAJSBHANDARI?style=for-the-badge&logo=github&label=Last%20Commit" alt="Last Commit"/>
+
+</div>
+
+---
+
+# 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SURAJSBHANDARI/SURAJSBHANDARI/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+> ⚠️ The snake requires a GitHub Actions workflow. Setup instructions are provided below.
+
+---
+
+# 📅 Contribution Calendar
+
+<div align="center">
+
+<a href="https://github.com/SURAJSBHANDARI">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SURAJSBHANDARI&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area_color=1F6FEB&area=true&hide_border=true" width="95%" alt="Contribution Calendar"/>
+
+</a>
+
+</div>
+
+---
+
+# 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/suraj-singh-bhandari-a536313b5/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:surajsbhandari.dev@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://portfolio-website-uvi8.onrender.com/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://github.com/SURAJSBHANDARI">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# 💬 Developer Quote
+
+<div align="center">
+
+> **"The best way to learn software engineering is to build software."**
+
+</div>
+
+---
+
+<div align="center">
+
+### 🚀 Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%"/>
+
+</div>
